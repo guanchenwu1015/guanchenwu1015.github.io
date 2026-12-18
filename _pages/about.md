@@ -81,3 +81,4 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 
+<script defer crossorigin="anonymous" src="https://gw-map-counter.guanchew.chatgpt.site/visit.js" referrerpolicy="no-referrer"></script>
